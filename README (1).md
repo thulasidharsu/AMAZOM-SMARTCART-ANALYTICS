@@ -1,0 +1,3 @@
+Smartcart Analytics is a data analytics project developed using MySQL and Power BI to analyze an e-commerce grocery platform. The project involves designing a normalized relational database, writing advanced SQL queries to extract business insights, and building interactive dashboards to visualize sales performance, customer behavior, inventory trends, and supplier analytics. It demonstrates practical skills in database management, data modeling, SQL optimization, and business intelligence to support data-driven decision-making.
+<img width="1168" height="652" alt="Screenshot 2026-08-03 102737" src="https://github.com/user-attachments/assets/6f265f5c-0a35-426e-a758-25a5787b9cf7" />
+
